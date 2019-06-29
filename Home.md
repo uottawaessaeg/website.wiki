@@ -2,4 +2,4 @@
 Lorum Ipsum
 
 # Notes
-[design notes]()
+[design notes](https://github.com/uottawaessaeg/website/wiki/Design#inspa)
